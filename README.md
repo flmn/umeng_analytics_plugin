@@ -16,6 +16,9 @@ Flutter 版友盟统计插件。
 await UMengAnalyticsPlugin.init(
     androidKey: '5dfc5b91cb23d26df0000a90',
     iosKey: '5dfc5c034ca35748d1000c4c',
+    // 可选，统计使用的版本号。iOS 默认为 Build 版本号（CFBundleVersion），
+    // 如需使用 App Store 的版本号，请传入 CFBundleShortVersionString 的值
+    appVersion: '1.0.0',
 );
 ```
 

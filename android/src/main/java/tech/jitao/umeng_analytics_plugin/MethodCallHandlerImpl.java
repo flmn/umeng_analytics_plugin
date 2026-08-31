@@ -72,6 +72,11 @@ public class MethodCallHandlerImpl implements MethodChannel.MethodCallHandler {
             MobclickAgent.setPageCollectionMode(MobclickAgent.PageMode.AUTO);
         }
 
+        String appVersion = call.argument("appVersion");
+        if (appVersion != null && !appVersion.isEmpty()) {
+            MobclickAgent.updateAppVersion(context, appVersion);
+        }
+
         result.success(true);
     }
 

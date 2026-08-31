@@ -1,3 +1,6 @@
+## [1.0.4] - 2020-05-14
+
+- 支持在 init 中通过 appVersion 设置统计使用的版本号（iOS 默认为 Build 版本号，可选使用 App Store 的版本号）
 ## [1.0.3] - 2020-04-28
 
 - 将 Android 的 minSdkVersion 由 21 降到 19。
